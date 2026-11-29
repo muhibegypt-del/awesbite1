@@ -1,13 +1,13 @@
-# a textured word — project instructions
+# a textured word: project instructions
 
 Boutique personal-brand site for Aneesa: English tutor, voice artist, content repurposer.
 Astro + vanilla CSS. No React, no Tailwind, no CSS-in-JS.
-Full spec: `docs/brief.md`. Content slots: `docs/slot-map.md`. Read those only when you need detail — do not load them for routine work.
+Full spec: `docs/brief.md`. Content slots: `docs/slot-map.md`. Read those only when you need detail; do not load them for routine work.
 
 ## Stack
 
 - Astro, static output. Zero JS shipped unless a component needs it.
-- Vanilla CSS with custom properties. Tokens in `src/styles/tokens.css` — never hardcode a colour or a spacing value.
+- Vanilla CSS with custom properties. Tokens in `src/styles/tokens.css`; never hardcode a colour or a spacing value.
 - Copy lives in `src/content/*.json`, never inline in templates.
 - Deploy: Vercel, static (`dist/`). No backend and no form service: the enquiry form was retired in November 2026 (a `mailto:` form did nothing for visitors without an email app); the contact page offers her Calendly booking, her address, Email me and Copy. Her Calendly link is set in `global.json` `contact.calendly` (`src/lib/discovery.js` points every discovery button at it). The Substack feed reader (`api/substack.js`) was removed in revision 6 with Substack itself; a blog is planned. A new enquiry box (revision 6 #1) waits for the owner's choice of form service.
 
@@ -33,7 +33,7 @@ src/
                            home.json is the retired pre-hub home, kept as content
   lib/images.js            resolves the JSON's /images/… paths to src/assets/images
   lib/typeset.js           q(): curly quotes and apostrophes at render time
-  styles/tokens.css        design tokens — source of truth
+  styles/tokens.css        design tokens, the source of truth
   styles/global.css        everything else
 public/fonts/              self-hosted WOFF2 (Literata, Instrument Sans, Reenie Beanie) + OFL licences.
                            Trimmed for speed (performance audit, November 2026): Literata roman keeps
@@ -78,8 +78,8 @@ The `.txt` files are extracts made because this cloud container cannot render PD
 
 **Known open items as of commit `c71f85a`** (expect these to fail or be unverifiable until the client supplies something):
 - VOICE-04: since revision 6, four audio samples and four videos (three from her Drive, re-encoded; 'Hello Paris' from a client's YouTube, loaded only when pressed). Video titles and the 'on screen' label are drafts. One more sample, from an old client, may still come.
-- ABOUT-02: which alternate portrait — not yet chosen; the current one is shown.
-- VIS-04, VIS-06: font options and her handwriting for *textured* — not yet supplied; current fonts kept.
+- ABOUT-02: which alternate portrait: not yet chosen; the current one is shown.
+- VIS-04, VIS-06: font options and her handwriting for *textured*: not yet supplied; current fonts kept.
 - CONTENT-02: the "highlighted passage" for the start of the Content introduction is not in N1/N2.
 - CONTENT-03/04: since revision 6 the socials are Instagram, TikTok and LinkedIn (Substack and Pinterest removed at her request); YouTube stays hidden until she has a channel. The Content page has no platform sections now; the named badges sit under its masthead.
 - SITE-05/06: two structure concepts were not prepared; the owner went straight to one.
@@ -90,7 +90,7 @@ The `.txt` files are extracts made because this cloud container cannot render PD
 - Revision 6 (November 2026): record and status in `audit/client-feedback-2026-11/feedback-6.md`. DRAFT for her approval: the About phrase 'teaching them how to connect with their examiner', the video titles. Open: the enquiry box (form service not chosen).
 - Feedback 5 points 18 to 25 were actioned on the owner's instruction with decisions recorded in `audit/client-feedback-2026-11/ssot-general.md`; the new package wording is DRAFT for her approval.
 
-## Design rules — do not violate these
+## Design rules: do not violate these
 
 - **Never use `#000000`.** Text is `var(--ink)` `#241C1A`. The client explicitly rejected black.
 - **Two accent tokens, and they are not interchangeable.** `--clay` `#AF593E` is 3.95:1 on paper: fills, marks and text ≥24px only. Anything smaller uses `--clay-ink` `#8F4530` (5.57:1 on paper, 4.53:1 on band).
@@ -107,7 +107,7 @@ The `.txt` files are extracts made because this cloud container cannot render PD
 - **Running copy is always Instrument Sans, as on the home page** (client, November 2026). No paragraph of continuous copy in the Literata lead, and no serif essay pages.
 - **Desktop type is larger.** The type tokens have a second ramp from 1024px that starts at exactly the size the first reaches at 1024. Feedback 5 (November 2026) raised body and small text on phones too (body 18px, small 17px; small 18px on desktop): nothing on the site is set below 17px. Check 390 and 1440 after any size change.
 - Body copy capped at `--measure` (30em, at most 68 characters). Never full-width paragraphs.
-- No dashes used as punctuation in new copy: no em dashes, no spaced hyphens, no other patterns that read as machine-written (client, November 2026). Her own copy keeps hers.
+- **No em dashes anywhere** (owner, November 2026): not in copy, hers included, not in page titles or meta, not in alt text, not in code comments. Rephrase with a comma, colon, semicolon or full stop. Page titles use ` · ` as the separator. `audit/emdash-inventory-2026-11.md` records the clean-up; check with `grep -rI "$(printf '\342\200\224')" src public astro.config.mjs` (it must find nothing). No other dash patterns that read as machine-written either: no spaced hyphens or spaced en dashes as punctuation. An unspaced en dash in a range (30–45 minutes) is fine.
 - Emphasis is italic, not bold.
 - One passage, one style. A larger `.lead` paragraph may only open a page or section (a standfirst), never sit in the middle of running text; a client's continuous copy is set in a single face and size throughout.
 - Two left edges only: the page edge (grid column 1) and the text edge (column 3).
@@ -146,5 +146,5 @@ Character limits in the slot map are layout constraints. Do not exceed them.
 - Match the existing page's structure when building a new one rather than inventing a second pattern.
 - Prefer editing an existing component over adding a new one.
 - Don't add dependencies without asking. The site builds with Astro and Lenis (smooth scroll, approved by the owner) and nothing else.
-- No TypeScript. `astro check` is unavailable — do not add `@astrojs/check` or `typescript`, and don't add a `check` script. (`interface Props` and inline annotations inside `.astro` files are fine; Astro strips them at build with no dependency. Nothing type-checks them.)
+- No TypeScript. `astro check` is unavailable; do not add `@astrojs/check` or `typescript`, and don't add a `check` script. (`interface Props` and inline annotations inside `.astro` files are fine; Astro strips them at build with no dependency. Nothing type-checks them.)
 - Don't create README or docs files unless asked.

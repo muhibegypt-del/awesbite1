@@ -15,8 +15,8 @@
         "I decided I wanted to design a one-stop shop; where students, creators, and authors alike could find me in my own literary haven.",
         "So, I got to work - and have since curated this space for us; a space where connection is made possible through the taught, written, and spoken word."
       ],
-      "audience": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author looking to voice life into the written word — you’re in the right place.",
-      "audienceRetired": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author or business looking to give new life and voice to the written word — you’re in the right place.",
+      "audience": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author looking to voice life into the written word, you’re in the right place.",
+      "audienceRetired": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author or business looking to give new life and voice to the written word, you’re in the right place.",
       "_comment_audience": "Revision 6 #14: her new wording for the last clause; the opening clause and her original dash are unchanged.",
       "_comment_offer": "November 2026: 'At a textured word, ' removed at the client's request; the sentence as she first wrote it is kept below as offerRetired.",
       "offer": "I work across the English spectrum: teaching, repurposing and performing words in all their textured forms.",
@@ -26,7 +26,7 @@
     "headline": "English teaching, content repurposing and narration, delivered with care.",
     "sub": "Thoughtful, professional support for students, authors and creators.",
     "pillarsHeading": "Three ways to work with me",
-    "pillarsLine": "Each service begins with careful attention—to the student, the text or the voice behind the idea.",
+    "pillarsLine": "Each service begins with careful attention to the student, the text or the voice behind the idea.",
     "pillarsCurrent": "You are here",
     "authorityHeading": "Aneesa",
     "authorityParagraphs": [
@@ -49,8 +49,8 @@
       "line": "Words aren't flat.",
       "lead": "They're",
       "emphasis": "textured.",
-      "lede": "“Texture” was the word I kept coming back to. We already know how the texture of a fabric or a dish changes the way it makes us feel — yet we rarely talk about words that way, even though the right word, in the right place, lands differently on everyone who hears it.",
-      "mission": "a textured word exists to help people learn, shape and voice language with intention — because words aren't flat, they're textured."
+      "lede": "“Texture” was the word I kept coming back to. We already know how the texture of a fabric or a dish changes the way it makes us feel, yet we rarely talk about words that way, even though the right word, in the right place, lands differently on everyone who hears it.",
+      "mission": "a textured word exists to help people learn, shape and voice language with intention, because words aren't flat, they're textured."
     },
 
     "_comment_image": "The hub hero photograph (chosen by the client). Moved here from the narration record, alt text verbatim; narration now uses the anthology portrait.",
@@ -166,7 +166,7 @@
       "id": "teaching",
       "routeLabel": "Teach",
       "_comment_pillar": "Service card treatment on the hub and on every spoke. Moved verbatim from PillarCards.astro.",
-      "pillarCard": { "tag": "TEACH", "title": "learn the words.", "line": "Teaching — KS3, I/GCSE & IELTS" },
+      "pillarCard": { "tag": "TEACH", "title": "learn the words.", "line": "Teaching: KS3, I/GCSE & IELTS" },
       "route": "/teaching",
       "number": "01",
       "tag": "TEACH",
@@ -269,7 +269,7 @@
 
       "proofHeading": "What parents and students say",
       "proof": null,
-      "proofPlaceholder": "[ TESTIMONIALS WILL GO HERE — 2 to 3 quotes, 240 characters each, from parents and students. Any review from a student under 18 needs written parental permission. ]"
+      "proofPlaceholder": "[ TESTIMONIALS WILL GO HERE: 2 to 3 quotes, 240 characters each, from parents and students. Any review from a student under 18 needs written parental permission. ]"
     },
 
     {
@@ -298,7 +298,7 @@
       "portfolioHeading": "Voice portfolio",
       "samplesPending": "Samples will be added here shortly.",
       "samplePendingLabel": "Voice sample not yet available",
-      "reelsPlaceholder": "[ VOICE REELS WILL GO HERE — three separate demos: fiction narration, corporate explainer, e-learning. MP3, 60 to 90 seconds each. This block sits at the top of the page because producers listen before they read. ]",
+      "reelsPlaceholder": "[ VOICE REELS WILL GO HERE: three separate demos: fiction narration, corporate explainer, e-learning. MP3, 60 to 90 seconds each. This block sits at the top of the page because producers listen before they read. ]",
 
       "problem": [
         "A book can take years to write. Its characters, tone and rhythm deserve a narrator who will understand the work before stepping up to the microphone.",
@@ -379,7 +379,7 @@
 
       "studioHeading": "Studio and turnaround",
       "studio": null,
-      "studioPlaceholder": "[ STUDIO SPEC WILL GO HERE — booth or treated room, microphone, interface, DAW, delivery formats, and typical turnaround. Corporate clients look for this to confirm broadcast quality. ]",
+      "studioPlaceholder": "[ STUDIO SPEC WILL GO HERE: booth or treated room, microphone, interface, DAW, delivery formats, and typical turnaround. Corporate clients look for this to confirm broadcast quality. ]",
 
       "_comment_background": "Voice: Further details, verbatim from the client's notes (approval PDF section 06). The Television Workshop story now lives in her About copy, so it is not repeated here; the earlier paragraph is kept below as content.",
       "background": {
@@ -495,7 +495,7 @@
 
       "examplesHeading": "Examples",
       "examples": null,
-      "examplesPlaceholder": "[ BEFORE AND AFTER EXAMPLES WILL GO HERE — one source (voice note or podcast) shown beside what it became. Two or three, with client permission. ]",
+      "examplesPlaceholder": "[ BEFORE AND AFTER EXAMPLES WILL GO HERE: one source (voice note or podcast) shown beside what it became. Two or three, with client permission. ]",
 
       "background": {
         "heading": "A focused working relationship",
@@ -554,7 +554,7 @@
       ],
       "empathy": "As a child, I found time pressure difficult even when I understood the subject. Years later, I needed a teacher to help me learn Arabic despite having access to countless free resources. Both experiences showed me that the right individual support can make all the difference.",
       "authority": "I have spent 12 years teaching English across England, Egypt, Saudi and Qatar, working with learners from age six to adult.",
-      "teachingBodies": "I've taught with the British Council in Egypt, and with The Oxford Partnership in Saudi Arabia — one of several schools under the Colleges of Excellence programme.",
+      "teachingBodies": "I've taught with the British Council in Egypt, and with The Oxford Partnership in Saudi Arabia, one of several schools under the Colleges of Excellence programme.",
       "whyHeading": "The value of individual attention",
       "why": [
         "Classrooms, production schedules and content platforms are designed to serve many people efficiently. That can leave limited space for the needs of one student, the intention behind one book or the individual voice behind an idea.",

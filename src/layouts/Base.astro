@@ -21,7 +21,7 @@ interface Props {
 
 const { title, description, bare = false, noindex = false, italicFirst = false } = Astro.props;
 
-const pageTitle = bare ? title : `${title} — ${global.meta.titleSuffix}`;
+const pageTitle = bare ? title : `${title} · ${global.meta.titleSuffix}`;
 const pageDescription = description ?? global.meta.description;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const socialImage = global.meta.ogImage ? new URL(global.meta.ogImage, Astro.site).href : null;

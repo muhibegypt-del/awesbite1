@@ -1,5 +1,5 @@
 /* ============================================================
-   a textured word — design tokens (Direction B, "Printed Matter")
+   a textured word: design tokens (Direction B, "Printed Matter")
 
    The single source of truth. Nothing downstream hardcodes a colour, a
    space, a size or a duration that exists here.

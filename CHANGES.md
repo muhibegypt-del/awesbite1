@@ -261,3 +261,7 @@ On `preview/feedback-5-general`. Her sheet, her answers to our questions, and th
 - **Google's business card:** structured data (WebSite, Organization, Person, with her social profiles) on every indexable page.
 
 Not done: the enquiry box (#1) waits for the owner's choice of form service.
+
+## 20. No em dashes anywhere (November 2026)
+
+Owner's instruction. The inventory, with every place and what replaced it, is [`audit/emdash-inventory-2026-11.md`](audit/emdash-inventory-2026-11.md). 47 places on 14 built pages (mostly the page title separator, now ` · `) and 48 in the source, all rephrased with a comma, colon or semicolon; her copy included. CLAUDE.md carries the rule and a check command.
