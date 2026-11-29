@@ -27,6 +27,27 @@ const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const socialImage = global.meta.ogImage ? new URL(global.meta.ogImage, Astro.site).href : null;
 const currentPath = Astro.url.pathname.replace(/\/+$/, '') || '/';
 
+/* Google's "business card" (revision 6): who the business is and who runs it,
+   on every page, from the content already on the site. */
+const home = new URL('/', Astro.site).href;
+const profiles = global.social.links.filter((link) => link.url).map((link) => link.url);
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'WebSite', '@id': `${home}#website`, url: home, name: global.meta.titleSuffix, inLanguage: 'en-GB', publisher: { '@id': `${home}#business` } },
+    {
+      '@type': 'Organization', '@id': `${home}#business`, name: global.meta.titleSuffix, url: home,
+      description: global.meta.description, email: global.contact.email,
+      founder: { '@id': `${home}#aneesa` }, sameAs: profiles,
+    },
+    {
+      '@type': 'Person', '@id': `${home}#aneesa`, name: 'Aneesa', url: new URL('/about/', Astro.site).href,
+      jobTitle: 'English teacher, writer and voice artist', image: socialImage ?? undefined,
+      worksFor: { '@id': `${home}#business` }, sameAs: profiles,
+    },
+  ],
+};
+
 /* The photograph grade. Mirrors --duo-shadow and --paper in tokens.css
    (SVG filter tables need numbers, not custom properties). Every photo is
    black and white, so luminance maps straight from one colour to the
@@ -51,6 +72,7 @@ const duoLift = [0, 1, 2].map((i) => {
     {!noindex && <link rel="canonical" href={canonical} />}
 
     <title>{pageTitle}</title>
+    {!noindex && <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />}
     <meta name="description" content={pageDescription} />
 
     <meta property="og:type" content="website" />

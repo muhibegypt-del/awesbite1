@@ -11,6 +11,7 @@ import SectionHead from '../components/SectionHead.astro';
 import Note from '../components/Note.astro';
 import PriceList from '../components/PriceList.astro';
 import TrackList from '../components/TrackList.astro';
+import VideoList from '../components/VideoList.astro';
 import ServiceList from '../components/ServiceList.astro';
 import OfferCards from '../components/OfferCards.astro';
 import { q } from '../lib/typeset.js';
@@ -72,6 +73,7 @@ const unsureHref = `/contact?about=${encodeURIComponent(offerSet?.topic ?? '')}`
             the page's other headings, so the sections share one scale (client revisions, November 2026). */}
         <SectionHead label={service.routeLabel} labelLarge heading={service.portfolioHeading} headingSmall id="portfolio-heading" />
         <TrackList />
+        <VideoList />
       </div>
     </section>
   )}
@@ -139,8 +141,30 @@ const unsureHref = `/contact?about=${encodeURIComponent(offerSet?.topic ?? '')}`
     </div>
   </section>
 
+  {/* Repurpose: her introduction, then the packages as cards (client revisions, November 2026),
+      straight under the raw material, where clients look first (revision 6 #7). */}
+  {offerSet && !types && (
+    <section class="sec sec--band" id="offers" aria-labelledby="offers-heading">
+      <div class="bleed">
+        <SectionHead label={offerSet.marker} heading={offerSet.intro.heading} lead={offerSet.intro.standfirst} id="offers-heading" />
+        <div class="prose col-text">
+          {offerSet.intro.paragraphs.map((line: string) => <p>{q(line)}</p>)}
+        </div>
+        <dl class="pairs col-wide space-7">
+          {offerSet.intro.services.map((sv: { label: string; body: string }) => <div class="reveal"><dt>{sv.label}</dt><dd>{q(sv.body)}</dd></div>)}
+        </dl>
+        <p class="col-text space-7">{q(offerSet.intro.close)}</p>
+        <div class="offers-wrap space-8"><OfferCards service={service.offers} route={service.route} /></div>
+        <div class="prose col-text offers__after">
+          {offerSet.custom && <p class="small">{q(offerSet.custom)}</p>}
+          <p class="small">{offerSet.unsure.before} <a class="textlink" href={unsureHref}>{offerSet.unsure.link}</a> {offerSet.unsure.after}</p>
+        </div>
+      </div>
+    </section>
+  )}
+
   {service.tracks && (
-    <section class="sec sec--band" aria-labelledby="tracks-heading">
+    <section class:list={['sec', { 'sec--band': !(offerSet && !types) }]} aria-labelledby="tracks-heading">
       <div class="bleed">
         <SectionHead label={service.tracksHeading} labelAs="h2" lead={service.rangeLine} id="tracks-heading" />
         <dl class="pairs col-wide">
@@ -174,6 +198,8 @@ const unsureHref = `/contact?about=${encodeURIComponent(offerSet?.topic ?? '')}`
     </section>
   )}
 
+  {/* How it works, only where she lists steps: Voice has none since revision 6 #10. */}
+  {service.method?.length > 0 && (
   <section class="sec sec--cream" aria-labelledby="method-heading">
     <div class="bleed">
       <SectionHead label={service.methodHeading} labelAs="h2" id="method-heading" />
@@ -188,35 +214,15 @@ const unsureHref = `/contact?about=${encodeURIComponent(offerSet?.topic ?? '')}`
       </div>
     </div>
   </section>
+  )}
 
-  {/* Voice: how larger projects are quoted, in place of a price list (feedback 5 #25). */}
+  {/* Voice: how projects are quoted, in place of a price list (feedback 5 #25, revision 6 #11). */}
   {service.quote && (
     <section class="sec sec--band" id="prices" aria-labelledby="quote-heading">
       <div class="bleed">
         <SectionHead label={service.quote.heading} labelAs="h2" lead={service.quote.body} id="quote-heading">
           <p><a class="btn" href={service.cta.href}>{service.cta.label}</a></p>
         </SectionHead>
-      </div>
-    </section>
-  )}
-
-  {/* Repurpose: her introduction, then the packages as cards (client revisions, November 2026). */}
-  {offerSet && !types && (
-    <section class="sec sec--band" id="offers" aria-labelledby="offers-heading">
-      <div class="bleed">
-        <SectionHead label={offerSet.marker} heading={offerSet.intro.heading} lead={offerSet.intro.standfirst} id="offers-heading" />
-        <div class="prose col-text">
-          {offerSet.intro.paragraphs.map((line: string) => <p>{q(line)}</p>)}
-        </div>
-        <dl class="pairs col-wide space-7">
-          {offerSet.intro.services.map((sv: { label: string; body: string }) => <div class="reveal"><dt>{sv.label}</dt><dd>{q(sv.body)}</dd></div>)}
-        </dl>
-        <p class="col-text space-7">{q(offerSet.intro.close)}</p>
-        <div class="offers-wrap space-8"><OfferCards service={service.offers} route={service.route} /></div>
-        <div class="prose col-text offers__after">
-          {offerSet.custom && <p class="small">{q(offerSet.custom)}</p>}
-          <p class="small">{offerSet.unsure.before} <a class="textlink" href={unsureHref}>{offerSet.unsure.link}</a> {offerSet.unsure.after}</p>
-        </div>
       </div>
     </section>
   )}

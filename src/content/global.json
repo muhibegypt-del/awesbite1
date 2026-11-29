@@ -50,19 +50,22 @@
     "_comment": "G-04. Never render a dead link — the column only appears once at least one URL exists.",
     "heading": "follow",
     "_comment_links": "Feedback 5 #4. YouTube: she could not create a channel yet.",
+    "_comment_revision6": "Revision 6 (November 2026): Instagram is her main account, so it leads; Substack is off for now (a blog comes later) and Pinterest is off at her request. Both kept under linksRetired.",
     "links": [
-      { "label": "Substack", "url": "https://atexturedword.substack.com/" },
+      { "label": "Instagram", "url": "https://www.instagram.com/atexturedword/" },
       { "label": "TikTok", "url": "https://www.tiktok.com/@atexturedword" },
-      { "label": "Pinterest", "url": "https://uk.pinterest.com/atexturedword/" },
       { "label": "LinkedIn", "url": "https://www.linkedin.com/in/aneesa-siddique-79b31676/" },
-      { "label": "Instagram", "url": null },
       { "label": "YouTube", "url": null }
+    ],
+    "linksRetired": [
+      { "label": "Substack", "url": "https://atexturedword.substack.com/" },
+      { "label": "Pinterest", "url": "https://uk.pinterest.com/atexturedword/" }
     ]
   },
 
   "contact": {
     "email": "hello@atexturedword.com",
-    "calendly": null,
+    "calendly": "https://calendly.com/hello-atexturedword/discovery-call",
     "_comment_calendly": "Her Calendly booking link (https://calendly.com/...). Once set, every Book a free discovery call button opens it and the contact page leads with it (src/lib/discovery.js)."
   },
 

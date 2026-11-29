@@ -15,7 +15,7 @@ interface Props {
   image?: string;
   imageAlt?: string;
   imagePosition?: string;
-  texture?: 'ruled' | 'hatched' | 'dotted';
+  texture?: 'dotted';
 }
 const { runhead, runheadHidden = false, title, audience, image, imageAlt = '', texture } = Astro.props;
 const plain = !image;

@@ -121,7 +121,7 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 .skip {
   position: absolute; top: var(--s-2); left: var(--s-2); z-index: var(--z-skip);
   padding: var(--s-2) var(--s-4);
-  background: var(--lift); border: 1px solid var(--rule); border-radius: var(--radius-sm);
+  background: var(--lift); border: 1px solid var(--rule); border-radius: var(--radius);
   font-size: var(--t-small); text-decoration: none;
   transform: translateY(-200%);
 }
@@ -250,7 +250,7 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
   color: var(--paper);
   background: var(--clay-ink);
   border: 0;
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius);
   text-decoration: none;
   cursor: pointer;
   transition: background-color var(--fast) var(--ease-out);
@@ -505,9 +505,8 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 .masthead__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
 .masthead--plain { padding-block-end: var(--sec-minor); border-bottom: 1px solid var(--rule); }
 
-/* Textures (feedback 5 #27): faint paper and pencil grounds, opt-in. */
-.texture-ruled { background-image: repeating-linear-gradient(to bottom, transparent 0 calc(var(--s-6) - 1px), var(--texture-rule) calc(var(--s-6) - 1px) var(--s-6)); }
-.texture-hatched { background-image: repeating-linear-gradient(135deg, transparent 0 calc(var(--s-2) - 1px), var(--texture-hatch) calc(var(--s-2) - 1px) var(--s-2)); }
+/* Texture (feedback 5 #27): faint printed dots, opt-in. The ruled and
+   hatched lines were taken off About at her request (revision 6 #3). */
 .texture-dotted { background-image: radial-gradient(circle, var(--texture-dot) 1px, transparent 1.5px); background-size: var(--s-3) var(--s-3); }
 
 @media (min-width: 1024px) {
@@ -552,13 +551,15 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 .note__heading { color: var(--clay-ink); }
 
 .prose + .honours { margin-block-start: var(--s-8); }
-.honours { display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
-.honours li { display: grid; gap: var(--s-1); align-content: start; padding-top: var(--s-4); border-top: 1px solid var(--rule); }
+.honours { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); }
+/* Tiles (revision 6 #13): soft corners, the role first, then one short line per detail. */
+.honours li { display: grid; gap: 0; align-content: start; padding: var(--s-5); background: var(--paper); border: 1px solid var(--rule); border-radius: var(--radius); }
+.honours__q { margin-bottom: var(--s-2); line-height: var(--lh-snug); }
 /* small-caps, not all-small-caps: lowercase letters become small capitals
    and real capitals stay full height, so DBS, QTS, PGCE and IELTS read as
    capitalised (client revisions, November 2026). */
 .honours__q { font-family: var(--serif-caps); font-size: var(--t-body); letter-spacing: var(--track-caps); font-variant-caps: small-caps; }
-.honours__b { font-family: var(--serif); font-style: italic; font-weight: 300; }
+.honours__b { font-family: var(--serif); font-size: var(--t-small); font-style: italic; font-weight: 300; line-height: var(--lh-snug); }
 
 @media (min-width: 1024px) {
   .bleed > .honours { grid-column: col 3 / content-end; grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -670,7 +671,7 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 /* Two offers (Repurpose since feedback 5 #23): two columns from the text edge, in line with the copy above, rather than two of three columns. */
 @media (min-width: 1024px) { .bleed > .offers-wrap:has(> .offers > li:nth-child(2):last-child) { grid-column: col 3 / content-end; } }
 @media (min-width: 1280px) { .offers:has(> li:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-.offer { display: flex; flex-direction: column; padding: var(--s-6); background: var(--lift); border: 1px solid var(--rule); }
+.offer { display: flex; flex-direction: column; padding: var(--s-6); background: var(--lift); border: 1px solid var(--rule); border-radius: var(--radius); }
 /* Card names and prices in Instrument Sans, not the light display serif (feedback 5, #3). */
 .offer__title { font-family: var(--sans); font-size: var(--t-lead); font-weight: 500; line-height: var(--lh-tight); }
 .offer__kicker { margin-top: var(--s-2); color: var(--dark); }
@@ -710,7 +711,7 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 .pkg__notes { display: grid; gap: var(--s-2); }
 .pkg__notes li { max-width: var(--measure); }
 
-.pkg__card { display: flex; flex-direction: column; align-self: start; padding: var(--s-6); background: var(--lift); border: 1px solid var(--rule); }
+.pkg__card { display: flex; flex-direction: column; align-self: start; padding: var(--s-6); background: var(--lift); border: 1px solid var(--rule); border-radius: var(--radius); }
 .pkg__price { font-family: var(--sans); font-size: var(--t-h2); font-weight: 500; line-height: 1; font-variant-numeric: lining-nums; color: var(--dark); }
 .pkg__term { margin-top: var(--s-2); color: var(--dark); }
 .pkg__summary { margin-top: var(--s-2); font-size: var(--t-small); color: var(--ink-soft); }
@@ -763,7 +764,7 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 /* A playable track (once audio exists). */
 .player { grid-column: 1 / -1; display: flex; align-items: center; gap: var(--s-3); }
 .player[hidden] { display: none; }
-.player__play { display: grid; place-items: center; flex: none; width: var(--target); height: var(--target); border: 1px solid var(--rule-strong); border-radius: var(--radius-md); color: var(--clay-ink); transition: border-color var(--fast) var(--ease-out), color var(--fast) var(--ease-out); }
+.player__play { display: grid; place-items: center; flex: none; width: var(--target); height: var(--target); border: 1px solid var(--rule-strong); border-radius: var(--radius); color: var(--clay-ink); transition: border-color var(--fast) var(--ease-out), color var(--fast) var(--ease-out); }
 .player__play:hover { border-color: var(--clay-ink); }
 /* SVG ignores the hidden attribute in some browsers: hide the inactive icon explicitly. */
 .player__play svg[hidden] { display: none; }
@@ -773,8 +774,29 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 .player__status:empty { display: none; }
 
 @media (min-width: 1024px) {
-  .bleed > .tracks, .bleed > .tracks__note { grid-column: col 3 / span 8; }
+  .bleed > .tracks, .bleed > .tracks__note, .bleed > .screens__label { grid-column: col 3 / span 8; }
+  .bleed > .screens { grid-column: col 3 / content-end; }
 }
+
+/* Her samples on screen (revision 6 #9): soft-cornered frames, letterboxed in
+   ink so the portrait social ad sits in the same 16:9 frame as the films. */
+.screens__label { margin-block: var(--s-8) var(--s-4); }
+.screens { display: grid; gap: var(--s-6); }
+.screen { display: grid; gap: var(--s-2); }
+.screen__head { display: flex; justify-content: space-between; align-items: baseline; gap: var(--s-4); }
+.screen__frame { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--ink); border-radius: var(--radius); }
+.screen__frame > video, .screen__frame > iframe, .screen__frame > button { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.screen__frame > video { object-fit: contain; }
+.screen__yt { display: block; padding: 0; background: none; cursor: pointer; }
+.screen__yt img { width: 100%; height: 100%; object-fit: cover; }
+.screen__play {
+  position: absolute; inset: 0; margin: auto; display: grid; place-items: center;
+  width: var(--s-8); height: var(--s-8); color: var(--paper); background: var(--clay-ink);
+  -webkit-mask: var(--shape-scallop) center / contain no-repeat; mask: var(--shape-scallop) center / contain no-repeat;
+  transition: transform var(--fast) var(--ease-out);
+}
+.screen__yt:hover .screen__play { transform: scale(1.08); }
+@media (min-width: 768px) { .screens { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* ============================================================
    The essay moment and the photograph beneath it
@@ -824,13 +846,8 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
    Content section
    ============================================================ */
 
-
-/* Her latest Substack posts on Content (filled by script; hidden when there are none). */
-.posts { display: grid; gap: var(--s-5); }
-.posts li { display: grid; gap: var(--s-1); padding-top: var(--s-4); border-top: 1px solid var(--rule); }
-.posts__title { font-size: var(--t-body); font-weight: 500; justify-self: start; }
-.posts__date { font-size: var(--t-small); color: var(--ink-soft); }
-.posts__summary { font-size: var(--t-small); color: var(--ink-soft); }
+/* Her named social badges under the Content masthead (revision 6 #5). */
+.masthead .social { margin-top: var(--s-5); }
 
 /* Social marks (feedback 5 #4): her picture's stamp badges. Each platform's
    own colour, a cream mark, a scalloped edge; the same on paper and on the
@@ -849,7 +866,12 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 .social__link:hover .social__mark { transform: scale(1.08); }
 .social--named .social__name { font-size: var(--t-body); text-decoration: underline; text-decoration-color: var(--rule-strong); text-decoration-thickness: 1px; text-underline-offset: 0.25em; }
 .social--named .social__link:hover .social__name { text-decoration-color: var(--clay); }
-.ftr__col .social { display: flex; gap: var(--s-3); }
+/* In the footer the badges carry their names too, as on the Content page
+   (revision 6 #5), one platform to a line. */
+.ftr__col .social { display: grid; gap: var(--s-1); }
+.ftr .social__link { text-decoration: none; }
+.ftr .social--named .social__name { font-size: inherit; text-decoration-color: color-mix(in srgb, var(--on-dark) 40%, transparent); }
+.ftr .social--named .social__link:hover .social__name { text-decoration-color: var(--on-dark); }
 
 
 /* ============================================================
@@ -952,7 +974,7 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 
 /* Qualifications on plum (client revisions, November 2026): paper type,
    paper hairlines. */
-.sec--dark .honours li { border-top-color: var(--on-dark-rule); }
+.sec--dark .honours li { background: color-mix(in srgb, var(--on-dark) 6%, transparent); border-color: var(--on-dark-rule); }
 .sec--dark .honours__b { color: var(--on-dark-soft); }
 
 /* Beyond client work: the text beside a writing photograph on desktop,

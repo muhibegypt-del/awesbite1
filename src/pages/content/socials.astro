@@ -1,6 +1,5 @@
 ---
-/* Content is one page now (approval PDF section 07). The section shows only
-   once a social link exists, so until then this address goes to the page itself. */
-import links from '../../content/content-links.json';
-return Astro.redirect(links.socials.some((link) => link.url) ? '/content#socials' : '/content', 301);
+/* Content is one page (approval PDF section 07). Since revision 6 its platform
+   sections are gone (the social badges sit at the top), so this address goes to the page. */
+return Astro.redirect('/content', 301);
 ---

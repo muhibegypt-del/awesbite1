@@ -1,14 +1,18 @@
 ---
-/** Credentials set as a list of honours. About uses `credentials`; Home
-    passes `homeCredentials` (client revisions, November 2026). */
+/** Her credentials as soft-cornered tiles: the role in small capitals, then
+    each detail on its own short line (revision 6 #12, #13). One list, the
+    same on Home and About. */
 import site from '../content/site.json';
 
-interface Props { items?: { qualification: string; body: string }[] }
+interface Props { items?: { qualification: string; lines: string[] }[] }
 const { items = site.credentials } = Astro.props;
 ---
 
 <ul class="honours" role="list">
   {items.map((c) => (
-    <li class="reveal"><span class="honours__q">{c.qualification}</span>{c.body && <> <span class="honours__b">{c.body}</span></>}</li>
+    <li class="reveal">
+      <span class="honours__q">{c.qualification}</span>
+      {c.lines.map((line) => <span class="honours__b">{line}</span>)}
+    </li>
   ))}
 </ul>

@@ -15,7 +15,9 @@
         "I decided I wanted to design a one-stop shop; where students, creators, and authors alike could find me in my own literary haven.",
         "So, I got to work - and have since curated this space for us; a space where connection is made possible through the taught, written, and spoken word."
       ],
-      "audience": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author or business looking to give new life and voice to the written word — you’re in the right place.",
+      "audience": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author looking to voice life into the written word — you’re in the right place.",
+      "audienceRetired": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author or business looking to give new life and voice to the written word — you’re in the right place.",
+      "_comment_audience": "Revision 6 #14: her new wording for the last clause; the opening clause and her original dash are unchanged.",
       "_comment_offer": "November 2026: 'At a textured word, ' removed at the client's request; the sentence as she first wrote it is kept below as offerRetired.",
       "offer": "I work across the English spectrum: teaching, repurposing and performing words in all their textured forms.",
       "offerRetired": "At a textured word, I work across the English spectrum: teaching, repurposing and performing words in all their textured forms.",
@@ -59,23 +61,104 @@
     "contentLink": { "label": "Explore the literary ecosystem", "href": "/content" }
   },
 
-  "_comment_credentials": "About page. Approval PDF section 03: 'Cert TESOL' with a space, Trinity once; the British Council caption is her exact wording, 'Teacher Training Programme'. 'Speakers of Other Languages' capitalised (client revisions, November 2026).",
+  "_comment_credentials": "Revision 6 #12 and #13 (November 2026): one list for Home and About, in her new order and detail, then the three she kept (BA, Cert TESOL, Enhanced DBS). Her words; 'Beginners - Advanced' typeset as a range. Each entry is a role and its short lines, set as tiles. The two earlier lists are kept below and not shown.",
   "credentials": [
-    { "qualification": "First-class BA (Hons)", "body": "English with a minor in American Literature and Film." },
-    { "qualification": "Cert TESOL (Trinity College London)", "body": "Teaching English to Speakers of Other Languages" },
-    { "qualification": "English PGCE", "body": "University of Nottingham" },
-    { "qualification": "British Council", "body": "Teacher Training Programme" }
+    {
+      "qualification": "English PGCE",
+      "lines": [
+        "State + Private Schools",
+        "University of Nottingham"
+      ]
+    },
+    {
+      "qualification": "IELTS Prep Tutor",
+      "lines": [
+        "General Exam",
+        "International House"
+      ]
+    },
+    {
+      "qualification": "ESL teacher",
+      "lines": [
+        "CEFR: Beginners–⁠Advanced",
+        "B1 Preliminary Exams",
+        "British Council"
+      ]
+    },
+    {
+      "qualification": "I/GCSE Examiner",
+      "lines": [
+        "English Language",
+        "Pearson Edexcel",
+        "(Summer, 2027)"
+      ]
+    },
+    {
+      "qualification": "First-class BA (Hons)",
+      "lines": [
+        "English with a minor in American Literature and Film"
+      ]
+    },
+    {
+      "qualification": "Cert TESOL (Trinity College London)",
+      "lines": [
+        "Teaching English to Speakers of Other Languages"
+      ]
+    },
+    {
+      "qualification": "Enhanced DBS",
+      "lines": [
+        "Disclosure and Barring Service"
+      ]
+    }
   ],
-
-  "_comment_homeCredentials": "Feedback 5 (November 2026): IELTS without a caption line (#8), English PGCE / University of Nottingham in place of PGCE and QTS (#9, both lists), Examiner (Summer, 2027) added (#10). Earlier: Home page (client revisions, November 2026). The About list above, with British Council captioned 'ESL teacher' only (the full phrase is already under Cert TESOL), and the two credentials moved here from the Teach page in their short form, no status wording. IELTS names its training provider in brackets, as Trinity is named for Cert TESOL. The IELTS caption is a placeholder until she sends the full name.",
-  "homeCredentials": [
-    { "qualification": "First-class BA (Hons)", "body": "English with a minor in American Literature and Film." },
-    { "qualification": "Cert TESOL (Trinity College London)", "body": "Teaching English to Speakers of Other Languages" },
-    { "qualification": "English PGCE", "body": "University of Nottingham" },
-    { "qualification": "British Council", "body": "ESL teacher" },
-    { "qualification": "Enhanced DBS", "body": "Disclosure and Barring Service" },
-    { "qualification": "IELTS (International House)", "body": "" },
-    { "qualification": "Examiner (Summer, 2027)", "body": "" }
+  "credentialsRetired": [
+    {
+      "qualification": "First-class BA (Hons)",
+      "body": "English with a minor in American Literature and Film."
+    },
+    {
+      "qualification": "Cert TESOL (Trinity College London)",
+      "body": "Teaching English to Speakers of Other Languages"
+    },
+    {
+      "qualification": "English PGCE",
+      "body": "University of Nottingham"
+    },
+    {
+      "qualification": "British Council",
+      "body": "Teacher Training Programme"
+    }
+  ],
+  "homeCredentialsRetired": [
+    {
+      "qualification": "First-class BA (Hons)",
+      "body": "English with a minor in American Literature and Film."
+    },
+    {
+      "qualification": "Cert TESOL (Trinity College London)",
+      "body": "Teaching English to Speakers of Other Languages"
+    },
+    {
+      "qualification": "English PGCE",
+      "body": "University of Nottingham"
+    },
+    {
+      "qualification": "British Council",
+      "body": "ESL teacher"
+    },
+    {
+      "qualification": "Enhanced DBS",
+      "body": "Disclosure and Barring Service"
+    },
+    {
+      "qualification": "IELTS (International House)",
+      "body": ""
+    },
+    {
+      "qualification": "Examiner (Summer, 2027)",
+      "body": ""
+    }
   ],
 
   "services": [
@@ -83,7 +166,7 @@
       "id": "teaching",
       "routeLabel": "Teach",
       "_comment_pillar": "Service card treatment on the hub and on every spoke. Moved verbatim from PillarCards.astro.",
-      "pillarCard": { "tag": "TEACH", "title": "learn the words.", "line": "Teaching — KS3, I/GCSE, ESL & IELTS" },
+      "pillarCard": { "tag": "TEACH", "title": "learn the words.", "line": "Teaching — KS3, I/GCSE & IELTS" },
       "route": "/teaching",
       "number": "01",
       "tag": "TEACH",
@@ -258,7 +341,9 @@
         { "industry": "Data management software", "sites": [{ "label": "ehsdata.com", "href": "https://ehsdata.com/" }] }
       ],
       "methodHeading": "How it works",
-      "method": [
+      "_comment_method_revision6": "Revision 6 #10: How it works deleted for Voice (she is not as granular with the voice process yet). The steps are kept below as methodRetired; an empty list hides the section.",
+      "method": [],
+      "methodRetired": [
         { "number": "01", "title": "Tell me about the project", "body": "" },
         { "number": "02", "title": "Find the voice", "body": "" },
         { "number": "03", "title": "Prepare the performance", "body": "" },
@@ -302,7 +387,7 @@
         "body": "Back in 2015, when I set up my first voiceover business, Stylish Voice, I had my professional demos recorded with Gary Terzza; channel 4’s continuity host for over two decades. It was under his tutelage that I made my first foray into the voiceover world and began to understand exactly what goes into bringing the very best of your voice into work that eventually spanned across audiobooks, commercials, explainers, IVRs, and much more. I also volunteered my time reading stories in care homes, where I further indulged in my love for performing words and bringing them to life."
       },
       "backgroundRetired": "My voice-work experience includes my former business, Stylish Voice. I was a student at The Television Workshop. I have also trained with voice coach Gary Terzza and at Derby Academy. My performance experience also includes spoken word with Beatfreeks and university theatre in England and Canada.",
-      "quote": { "heading": "Narration prices", "body": "Larger projects are priced per finished hour and quoted according to word count, finished audio length, usage and project requirements." },
+      "quote": { "heading": "Narration prices", "body": "Projects are priced per finished hour and quoted according to word count, finished audio length, usage and project requirements." },
       "_comment_quote": "Feedback 5 #25: her message, emphasised in its own section in place of the prices, with the custom audition as its button. It was the small print under How it works (footnoteRetired).",
       "footnoteRetired": "Larger projects are priced per finished hour and quoted according to word count, finished audio length, usage and project requirements.",
       "proofHeading": "Testimonials",
@@ -423,6 +508,8 @@
   ],
 
   "about": {
+    "_comment_revision6": "Revision 6 #14 (her words): 'Words have elevated people…' replaced by her 'I can help students and small business owners…' sentence. She asked for a clearer phrase than 'teaching them the grade to connect with their examiner'; 'teaching them how to connect with their examiner' is our DRAFT for her approval. 'deep-rooted' became her 'deepened'. Earlier wording kept under revision6Retired.",
+    "revision6Retired": ["Words have elevated people by allowing them to understand not only themselves, but the world around them, and have granted them real opportunities in their own lives.", "I can help students and small business owners by either teaching them the grade to connect with their examiner, repurposing their voice to connect with their readers, or performing their words to connect with their listeners.", "my extensive travels have only ever deep-rooted love for words, culture, and connection."],
     "_comment": "About copy verbatim from the client's notes (approval PDF section 03), broken into paragraphs at sentence ends. The earlier About copy is kept under `retired` as content and is not shown.",
     "heading": "Aneesa",
     "intro": "I am an English teacher, writer, and voice artist with 12 years of classroom experience across four countries. My work is grounded in listening closely, identifying what is needed and responding with care.",
@@ -431,10 +518,10 @@
       "href": "https://www.thetelevisionworkshop.co.uk/"
     },
     "paragraphs": [
-      "Discovering that I had a natural knack with the English language from a young age, I then knew that I wanted to use these same words to help others; whether teaching, writing, or performing them. Words have elevated people by allowing them to understand not only themselves, but the world around them, and have granted them real opportunities in their own lives.",
+      "Discovering that I had a natural knack with the English language from a young age, I then knew that I wanted to use these same words to help others; whether teaching, writing, or performing them. I can help students and small business owners by either teaching them how to connect with their examiner, repurposing their voice to connect with their readers, or performing their words to connect with their listeners.",
       "My teenage years and early twenties were spent at various acting schools across the Midlands, culminating in my training at the renowned Television Workshop, where I became familiar with auditioning for both plays and casting directors. This fed into my already existent love for theatre and film. During this time, I also performed as a spoken word poet and volunteered my time reading stories in care homes, where I further indulged in my love for performing words and bringing them to life.",
       "From a young age I also knew I wanted to teach abroad and see the world. So upon graduating with a 1st class in English, I initially taught as an English teaching assistant across primary and secondary schools, before teaching English as a second language with the British Council in Egypt, before then moving to Saudi Arabia. I returned to the UK to gain my PGCE before receiving my QTS in Qatar. It was here that I then taught English Language and Literature to 11-18 year olds for 5 years at a private British international school.",
-      "From America to Australia; Canada to Croatia; or Morocco to Malaysia - my extensive travels have only ever deep-rooted love for words, culture, and connection.",
+      "From America to Australia; Canada to Croatia; or Morocco to Malaysia - my extensive travels have only ever deepened love for words, culture, and connection.",
       "After years of travel, a textured word is a place where my love for words, literature, analysis and performance can finally come and take root; where I can encapsulate my years wrapped up in all things - and use these skills to help others achieve their own goals; whether for an exam, content, or an audiobook. It is a place that enables me to work with an array of people, all with different goals in mind, but a shared interest in utilising words to get there."
     ],
     "portrait": "/images/aneesa-with-poetry-anthology.webp",

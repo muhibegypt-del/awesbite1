@@ -9,7 +9,7 @@ Full spec: `docs/brief.md`. Content slots: `docs/slot-map.md`. Read those only w
 - Astro, static output. Zero JS shipped unless a component needs it.
 - Vanilla CSS with custom properties. Tokens in `src/styles/tokens.css` — never hardcode a colour or a spacing value.
 - Copy lives in `src/content/*.json`, never inline in templates.
-- Deploy: Vercel, static (`dist/`), plus one small Vercel Function, `api/substack.js`, which reads her Substack feed for the Content page (cached 30 minutes). No other backend and no form service: the enquiry form was retired in November 2026 (a `mailto:` form did nothing for visitors without an email app); the contact page offers her address, Email me and Copy, and her Calendly link once `global.json` `contact.calendly` is set (`src/lib/discovery.js` points every discovery button at it).
+- Deploy: Vercel, static (`dist/`). No backend and no form service: the enquiry form was retired in November 2026 (a `mailto:` form did nothing for visitors without an email app); the contact page offers her Calendly booking, her address, Email me and Copy. Her Calendly link is set in `global.json` `contact.calendly` (`src/lib/discovery.js` points every discovery button at it). The Substack feed reader (`api/substack.js`) was removed in revision 6 with Substack itself; a blog is planned. A new enquiry box (revision 6 #1) waits for the owner's choice of form service.
 
 ## Structure
 
@@ -20,15 +20,16 @@ src/
   pages/                   index (hub), teaching, repurposing, narration (labelled Voice),
                            about, contact, content (one page), thank-you, 404
                            redirects: tuition, writing; content/introduction, substack,
-                           youtube, socials, collaborations (to /content sections)
+                           youtube, socials, collaborations (to /content or its sections)
   components/              Header, Footer, Wordmark, PencilMark, Photo, HubHero, Masthead,
                            SectionHead, ServiceList, Honours, EssayBand, Note, PriceList,
-                           TrackList
+                           TrackList, VideoList, SocialLinks, OfferCards
                            (ServiceList = the Teach / Repurpose / Voice route rows, used on
                            the home first screen and as onward links on service pages)
   content/                 all copy as JSON: site.json (hub, services, about, contact),
                            pages.json (page copy and meta), global.json (nav, footer, meta),
-                           content-links.json, narration-tracks.json;
+                           offerings.json, narration-tracks.json (audio),
+                           narration-videos.json (her samples on screen);
                            home.json is the retired pre-hub home, kept as content
   lib/images.js            resolves the JSON's /images/… paths to src/assets/images
   lib/typeset.js           q(): curly quotes and apostrophes at render time
@@ -40,11 +41,11 @@ public/fonts/              self-hosted WOFF2 (Literata, Instrument Sans, Reenie 
                            (it is only used at 17 to 29px); Reenie Beanie holds a to z, space and
                            . , ' only (it only sets the name). Re-trim if any of that changes.
 public/audio/              voice samples: neutral filenames, ID3 tags stripped
+public/video/              her samples on screen: 720p H.264, metadata stripped, a JPEG poster each
 src/pages/sitemap.xml.js   the sitemap, from the page list and offerings.json; robots.txt.js points to it
 src/lib/discovery.js       where every Book a free discovery call button goes (Calendly once set, else /contact)
-api/substack.js            Vercel Function: her latest Substack posts as JSON for the Content page
-vercel.json                security headers on every page; cache headers: fonts and audio are cached
-                           for a year, so a changed font or audio file must get a new filename
+vercel.json                security headers on every page; cache headers: fonts, audio and video are
+                           cached for a year, so a changed file must get a new filename
 ```
 
 Photographs live in `src/assets/images` and always go through `components/Photo.astro` (astro:assets `<Picture>`, AVIF + WebP, graded). `public/images` keeps one copy for the OG image only.
@@ -76,16 +77,17 @@ The `.txt` files are extracts made because this cloud container cannot render PD
 **To change the site against it:** copy from N1/N2 verbatim (check by script against the `.txt`; moving paragraphs is allowed, rewording is not), cite the checklist ID in each commit message, and update `CHANGES.md` section 9/10.
 
 **Known open items as of commit `c71f85a`** (expect these to fail or be unverifiable until the client supplies something):
-- VOICE-04: eight samples since feedback 5 (#7): four added from her Drive links (titles are drafts); one more, from an old client, may still come.
+- VOICE-04: since revision 6, four audio samples and four videos (three from her Drive, re-encoded; 'Hello Paris' from a client's YouTube, loaded only when pressed). Video titles and the 'on screen' label are drafts. One more sample, from an old client, may still come.
 - ABOUT-02: which alternate portrait — not yet chosen; the current one is shown.
 - VIS-04, VIS-06: font options and her handwriting for *textured* — not yet supplied; current fonts kept.
 - CONTENT-02: the "highlighted passage" for the start of the Content introduction is not in N1/N2.
-- CONTENT-03/04: Substack, TikTok, Pinterest and LinkedIn links supplied in feedback 5 (#4) and shown; YouTube stays hidden until she has a channel.
+- CONTENT-03/04: since revision 6 the socials are Instagram, TikTok and LinkedIn (Substack and Pinterest removed at her request); YouTube stays hidden until she has a channel. The Content page has no platform sections now; the named badges sit under its masthead.
 - SITE-05/06: two structure concepts were not prepared; the owner went straight to one.
 - SITE-08: no handover walkthrough yet.
 - COPY-03 note: her offer sentence ("At a textured word, I work across…") is shown second on Home, straight after the greeting, so the offer is clear first; the rest is in her order. Flag it, do not silently "fix" it.
 - TEACH: primary school content was deleted at her request (November 2026).
-- November 2026 round, still open: the "texture" remark (unchanged), wording for a teaching item in the collaborations list, and whether About's British Council caption should match Home's "ESL teacher". (The IELTS full name was dropped in feedback 5 #8; the Teach packages were settled in #19.)
+- November 2026 round, still open: the "texture" remark (unchanged), wording for a teaching item in the collaborations list, (About's credentials now match Home's: revision 6 #12.) (The IELTS full name was dropped in feedback 5 #8; the Teach packages were settled in #19.)
+- Revision 6 (November 2026): record and status in `audit/client-feedback-2026-11/feedback-6.md`. DRAFT for her approval: the About phrase 'teaching them how to connect with their examiner', the video titles. Open: the enquiry box (form service not chosen).
 - Feedback 5 points 18 to 25 were actioned on the owner's instruction with decisions recorded in `audit/client-feedback-2026-11/ssot-general.md`; the new package wording is DRAFT for her approval.
 
 ## Design rules — do not violate these
@@ -100,7 +102,7 @@ The `.txt` files are extracts made because this cloud container cannot render PD
 - Section rhythm `--sec` 64 / 64 / 96 (phone / tablet / desktop); `--sec-minor` 48 / 48 / 64 for a section holding a line or two (UI audit, November 2026; it was 64/96/128). Two sections of different colour leave both paddings between their content (128 / 128 / 192). Paper and cream read as one surface, so where they meet the gap is one `--sec`, split evenly either side of the seam.
 - No magic numbers in `global.css`: sizes, line-heights, touch targets and stacking order come from tokens (`--t-name`, `--t-rate`, `--t-option`, `--lh-tight`, `--lh-snug`, `--target` 44px, `--z-header`/`--z-grain`/`--z-skip`). Optical nudges in em (a glyph's overhang, a 7px chevron) are the only exception.
 - Breakpoints are 768, 1024 and 1280 (min-width). A range ends at `.98px` (`max-width: 1023.98px`) so a fractional, zoomed width never falls between two ranges. CSS cannot read custom properties in `@media`, so the values are repeated; tokens.css documents them.
-- Radii: 0 for structure, 2px for fields and buttons, 10px for the audio player. The social badges are the one exception: a scalloped stamp shape (`--shape-scallop`), at the client's request.
+- Radii: one soft radius, `--radius` 12px, on buttons, fields, cards, credential tiles, video frames and the play button (client, revision 6). Full-width bands, sections and photographs stay square (0). The social badges and play badges are the one exception: a scalloped stamp shape (`--shape-scallop`), at the client's request.
 - Two families only. **Literata** for display, headings, a single standfirst under a title, pull-quotes and labels (true small caps). **Instrument Sans** for body, UI, nav, buttons and figures. No monospace anywhere.
 - **Running copy is always Instrument Sans, as on the home page** (client, November 2026). No paragraph of continuous copy in the Literata lead, and no serif essay pages.
 - **Desktop type is larger.** The type tokens have a second ramp from 1024px that starts at exactly the size the first reaches at 1024. Feedback 5 (November 2026) raised body and small text on phones too (body 18px, small 17px; small 18px on desktop): nothing on the site is set below 17px. Check 390 and 1440 after any size change.
@@ -132,7 +134,7 @@ Menus are `<details>` and must work with no JavaScript. Every section is labelle
 
 LCP < 2.0s mobile. CLS < 0.05. Home under 900KB, JS under 140KB gzipped.
 Literata roman, Instrument Sans and Reenie Beanie are preloaded on every page, and Literata italic only on Content (Base `italicFirst`), where its large italic tags moved the layout when it arrived late; elsewhere it would queue ahead of the first photograph; the fallback faces are metric-matched in `global.css` so the swap does not shift layout. Lenis starts after the page has loaded (it measures the page when it starts).
-Calendly and any Instagram script load **on interaction only**, never on page load.
+Calendly, the YouTube film on Voice and any Instagram script load **on interaction only**, never on page load. Videos use `preload="none"` and a poster, like the audio.
 
 ## Content
 

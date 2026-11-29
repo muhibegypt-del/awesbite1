@@ -1,0 +1,10 @@
+{
+  "_comment": "Revision 6 #9: the original videos for her samples. Three came from her Drive (re-encoded at 720p, metadata stripped); 'Hello Paris' is on a client's YouTube channel and loads only when pressed, from youtube-nocookie.com. Titles and the 'on screen' label are DRAFT for her approval. The three Drive samples no longer appear as audio-only tracks.",
+  "heading": "on screen",
+  "videos": [
+    { "id": "voice-software-explainer", "title": "Software explainer", "tag": "3:03", "src": "/video/voice-software-explainer.mp4", "poster": "/video/voice-software-explainer.jpg" },
+    { "id": "voice-charity-film", "title": "Charity film", "tag": "4:57", "src": "/video/voice-charity-film.mp4", "poster": "/video/voice-charity-film.jpg" },
+    { "id": "voice-social-ad", "title": "Social ad", "tag": "1:22", "src": "/video/voice-social-ad.mp4", "poster": "/video/voice-social-ad.jpg" },
+    { "id": "voice-hello-paris", "title": "Animated short: Hello Paris", "tag": "YouTube", "youtube": "VaZIPc3z2-Q", "poster": "/video/voice-hello-paris.jpg" }
+  ]
+}

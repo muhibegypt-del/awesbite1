@@ -244,3 +244,20 @@ On `preview/feedback-5-general`, owner's requests.
 - **Her Substack posts appear on the Content page automatically.** Substack's feed cannot be read from a visitor's browser, so a small Vercel Function (`api/substack.js`) reads it and Vercel caches the answer for 30 minutes: a new post shows within half an hour, with no rebuild. The latest three posts show under her Substack section (title, date, a short summary, opening in a new tab); with no posts yet, or if the feed cannot be read, nothing extra shows. No new dependencies.
 - **The enquiry form is retired.** It opened a ready-made email in the visitor's email app and did nothing where none is set up (most work computers, many phones). Her address (Google Workspace, receiving mail) is now shown with Email me and a Copy button that confirms 'Copied'; without script the address and Email me still work. Every Book a free discovery call button goes to the contact page, or straight to her Calendly once `contact.calendly` is set in `global.json`, which also puts booking first on the contact page.
 
+
+## 19. Revision 6 (November 2026)
+
+On `preview/feedback-5-general`. Her sheet, her answers to our questions, and the owner's decisions; the record is [`audit/client-feedback-2026-11/feedback-6.md`](audit/client-feedback-2026-11/feedback-6.md).
+
+- **Soft corners (#2):** one radius, `--radius` 12px, on buttons, fields, offer and package cards, credential tiles, video frames and the play button. Full-width bands and photographs stay square, as in her example.
+- **About (#3, and her follow-up):** the ruled lines at the top and the hatching on the plum band are gone; the faint dots on the blush band stay.
+- **Socials (#4, #5):** Instagram (her main account) added and first; Substack (for now; a blog comes later) and Pinterest removed. The Content page's Substack and Socials sections are gone; her badges sit under the Content masthead, named, from the same list as the footer, which now names them too. `api/substack.js` and `content-links.json` removed.
+- **Teach (#6):** ESL dropped to focus on IELTS: the card is 'IELTS' with her line, 'Refine your reading, listening, speaking and writing skills for the IELTS exam.' The British Council ESL credential stays.
+- **Repurpose (#7):** the packages sit straight under 'the raw material'; 'What I take on' moves to paper so two blush bands never touch.
+- **Voice (#9 to #11):** the second social ad removed; the software explainer, charity film and social ad now play as their original videos (720p, no metadata, nothing loads until pressed), with 'Hello Paris' from YouTube loading only when pressed; the audio list keeps her four audio-only samples. 'How it works' removed. 'Larger projects' is now 'Projects'.
+- **Credentials (#12, #13):** one list for Home and About, her four in her order and detail, then BA, Cert TESOL and Enhanced DBS, as soft tiles: the role, then one short line per detail.
+- **Copy (#14):** Home, 'or an author looking to voice life into the written word'; About, her 'I can help students and small business owners…' sentence replaces 'Words have elevated people…' (with 'teaching them how to connect with their examiner' as a DRAFT clearer phrase, at her request), and 'deepened' for 'deep-rooted'.
+- **Discovery calls:** every Book a free discovery call button opens her Calendly page in a new tab.
+- **Google's business card:** structured data (WebSite, Organization, Person, with her social profiles) on every indexable page.
+
+Not done: the enquiry box (#1) waits for the owner's choice of form service.

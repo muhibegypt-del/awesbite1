@@ -305,3 +305,40 @@ In feedback 5 she also listed a YouTube video with her voice clients: "not sure 
 ---
 
 *Verified 27 November 2026 by script against the PDF, the live site and the repo: 38 checks (the PDF's points and screenshots; each live text, section order and link quoted above; feedback 5 quotes; the domain's MX record; the Drive files' sizes). Two first-run failures were faults in the check, not the record: `texture-ruled` is in the shared stylesheet on every page but used only by the About masthead, and the footer already prints each platform name, but visually hidden.*
+
+---
+
+## Her answers (29 November 2026) and what was done
+
+Her replies to the seven questions, via Muhib:
+
+1. Instagram: https://www.instagram.com/atexturedword/
+2. The Audiobook, Commercial, Health explainer and IVR samples have no videos.
+3. "Hello Paris" is her voice; show it if possible.
+4. Point 8: "Updated" (nothing further to do).
+5. Replace "Words have elevated people…" with her new sentence.
+6. "teaching them the grade…": "the wording is weird again… Do you have a clearer line?" We used "teaching them how to connect with their examiner" (DRAFT, for her approval).
+7. Keep BA, Cert TESOL and Enhanced DBS; she wants the section clear and tight, not clunky.
+
+Also: her Calendly link, https://calendly.com/hello-atexturedword/discovery-call; remove Pinterest; and (follow-up) take the lines off About.
+
+| # | Status | What was done |
+|---|---|---|
+| 1 | **Open** | Enquiry box waits for the owner's choice of form service. Calendly now leads the contact page. |
+| 2 | Done | `--radius` 12px on buttons, fields, cards, tiles, video frames, play button; bands and photos square. |
+| 3 | Done | Ruled lines (top) and hatching (plum band) removed from About; the dots on the blush band stay. |
+| 4 | Done | Instagram added first; Substack and Pinterest removed; YouTube still waits for a channel. |
+| 5 | Done | Content's Substack and Socials sections removed; named badges under the masthead; footer badges named; one shared list. |
+| 6 | Done | ESL & IELTS → IELTS, her line as the body; "Available for…" and the Teach meta description updated. |
+| 7 | Done | Repurpose packages straight under "the raw material". |
+| 8 | Done | She updated it herself. |
+| 9 | Done | Social ad 2 removed. Software explainer, charity film and social ad shown as their original videos (720p); "Hello Paris" from YouTube, loading only when pressed. |
+| 10 | Done | Voice "How it works" removed (steps kept in the JSON). |
+| 11 | Done | "Projects are priced per finished hour…". |
+| 12 | Done | About shows the same credentials as Home. |
+| 13 | Done | Her four in her order and detail, then BA, Cert TESOL, Enhanced DBS, as soft tiles. Not a drop-down. |
+| 14 | Done | Home "or an author looking to voice life into the written word"; About sentence replaced; "deepened". |
+
+Added at the owner's request: structured data ("business card" for Google) on every indexable page; every discovery button opens Calendly.
+
+Note for the owner: the software explainer (her client in4it's demo) shows Amazon Web Services access keys on screen at about 0:40. It is the client's published video and the keys are almost certainly inactive; the poster frame avoids it.

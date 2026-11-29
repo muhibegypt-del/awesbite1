@@ -16,15 +16,18 @@
         "body": "Develop the analytical, critical and written skills needed to engage deeply with English Language and Literature."
       },
       {
-        "id": "esl-ielts",
-        "label": "ESL & IELTS",
+        "id": "ielts",
+        "label": "IELTS",
         "tagline": "Find the words. Find your confidence.",
-        "body": "Develop practical English for life, study and work — from everyday communication to IELTS preparation."
+        "body": "Refine your reading, listening, speaking and writing skills for the IELTS exam.",
+        "_comment_revision6": "Revision 6 #6: ESL dropped to focus on IELTS; her suggested line, capitalised. The earlier label and body are kept below.",
+        "labelRetired": "ESL & IELTS",
+        "bodyRetired": "Develop practical English for life, study and work — from everyday communication to IELTS preparation."
       }
     ],
     "marker": "Lessons and packages",
     "_comment_marker": "DRAFT: section label.",
-    "availableFor": "Available for KS3 English, I/GCSE and ESL & IELTS.",
+    "availableFor": "Available for KS3 English, I/GCSE and IELTS.",
     "_comment_availableFor": "DRAFT: she asked for these options for all three types of teaching.",
     "topic": "English tuition",
     "note": "A family’s place is kept during short holidays. With 48 hours’ notice a lesson can be moved to another time in the same month.",

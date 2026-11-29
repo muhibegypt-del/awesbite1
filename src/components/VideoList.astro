@@ -1,0 +1,51 @@
+---
+/**
+ * Her samples on screen (revision 6 #9): the original videos, for page
+ * variety. preload="none" and a poster frame, so nothing downloads until
+ * someone presses play. The YouTube film shows a poster saved on the site
+ * and only loads YouTube (youtube-nocookie.com) when pressed. One piece of
+ * media plays at a time across the page, audio included.
+ */
+import data from '../content/narration-videos.json';
+---
+
+<h3 class="label screens__label">{data.heading}</h3>
+<ul class="screens" role="list">
+  {data.videos.map((v) => (
+    <li class="screen reveal">
+      <p class="screen__head"><span class="track__title" id={`video-${v.id}`}>{v.title}</span> <span class="track__tag">{v.tag}</span></p>
+      <div class="screen__frame">
+        {v.src ? (
+          <video controls preload="none" playsinline poster={v.poster} src={v.src} aria-labelledby={`video-${v.id}`}></video>
+        ) : (
+          <button class="screen__yt" type="button" data-youtube={v.youtube} data-title={v.title}>
+            <img src={v.poster} alt="" loading="lazy" decoding="async" />
+            <span class="screen__play" aria-hidden="true"><svg viewBox="0 0 24 24" width="28" height="28"><path d="M7 4v16l14-8z" fill="currentColor" /></svg></span>
+            <span class="visually-hidden">Play {v.title} (loads YouTube)</span>
+          </button>
+        )}
+      </div>
+    </li>
+  ))}
+</ul>
+
+<script>
+  /* One at a time: whatever starts playing pauses every other audio or video. */
+  document.addEventListener('play', (event) => {
+    document.querySelectorAll<HTMLMediaElement>('audio, video').forEach((media) => { if (media !== event.target) media.pause(); });
+  }, true);
+
+  /* The YouTube film loads only when pressed. */
+  document.querySelectorAll<HTMLButtonElement>('[data-youtube]').forEach((button) => {
+    button.addEventListener('click', () => {
+      document.querySelectorAll<HTMLMediaElement>('audio, video').forEach((media) => media.pause());
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${button.dataset.youtube}?autoplay=1&rel=0`;
+      frame.title = button.dataset.title ?? 'Video';
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      button.replaceWith(frame);
+      frame.focus();
+    });
+  });
+</script>
