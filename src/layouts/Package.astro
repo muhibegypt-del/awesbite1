@@ -39,6 +39,7 @@ const lead = offer.lead ?? set.availableFor;
           <p class="label pkg__crumb"><a href={`${service.route}#offers`}>{service.routeLabel}</a> · {offer.kicker}</p>
           <h1 class="pkg__title" id="pkg-title">{offer.title}</h1>
           <p class="lead">{q(lead)}</p>
+          {offer.about?.map((line: string) => <p class="pkg__about">{q(line)}</p>)}
 
           {set.types && (
             <section class="pkg__part" aria-labelledby="who-heading">
@@ -58,6 +59,20 @@ const lead = offer.lead ?? set.availableFor;
             <section class="pkg__part" aria-labelledby="provides-heading">
               <h2 class="h3" id="provides-heading">{labels.provides}</h2>
               <p>{q(offer.provides)}</p>
+            </section>
+          )}
+
+          {/* Her application steps (Muhib 7): the form is linked once she has made it. */}
+          {offer.start?.length > 0 && (
+            <section class="pkg__part" aria-labelledby="start-heading">
+              <h2 class="h3" id="start-heading">{labels.start}</h2>
+              <ol class="pkg__start" role="list">
+                {offer.start.map((step: string, i: number) => (
+                  <li>{i === 0 && offer.applyHref
+                    ? <a class="textlink" href={offer.applyHref} target="_blank" rel="noopener noreferrer">{q(step)}<span class="visually-hidden">{global.newTab}</span></a>
+                    : q(step)}</li>
+                ))}
+              </ol>
             </section>
           )}
 

@@ -39,6 +39,13 @@ const hasDetails = service.studio || service.examples?.length || service.backgro
 const offerSet: Record<string, any> | null = service.offers ? (offerings as Record<string, any>)[service.offers] : null;
 const types = offerSet?.types;
 const unsureHref = `/contact?about=${encodeURIComponent(offerSet?.topic ?? '')}`;
+/* Her emphasis in the JSON is *asterisked*; it is set in italic, never bold. */
+const emph = (line: string) => q(line).split(/\*(.+?)\*/);
+/* Her services with a 'flow' (what you send, what it becomes) are set as
+   a picture of the two lists; the rest stay label and body pairs (Muhib 7 #11). */
+const flowServices = offerSet?.intro?.services?.filter((sv: { flow?: unknown }) => sv.flow) ?? [];
+const pairServices = offerSet?.intro?.services?.filter((sv: { flow?: unknown }) => !sv.flow) ?? [];
+const discoveryAttrs = { href: discovery.href, target: discovery.external ? '_blank' : undefined, rel: discovery.external ? 'noopener noreferrer' : undefined };
 ---
 
 <Base title={meta.title} description={meta.description}>
@@ -141,6 +148,20 @@ const unsureHref = `/contact?about=${encodeURIComponent(offerSet?.topic ?? '')}`
     </div>
   </section>
 
+  {/* Why repurposing, above the packages so the value comes before the
+      prices, with the booking button repeated after it (Muhib 7). */}
+  {service.why && (
+    <section class="sec sec--cream" aria-labelledby="why-heading">
+      <div class="bleed">
+        <SectionHead label={service.why.label} labelAs="h2" id="why-heading" />
+        <div class="prose col-text why">
+          {service.why.paragraphs.map((line: string) => <p class="reveal">{emph(line).map((part, i) => i % 2 ? <em>{part}</em> : part)}</p>)}
+        </div>
+        {service.ctaRepeat && <p class="col-text cta-again"><a class="btn btn--lg" {...discoveryAttrs}>{discovery.label}{discovery.external && <span class="visually-hidden">{global.newTab}</span>}</a></p>}
+      </div>
+    </section>
+  )}
+
   {/* Repurpose: her introduction, then the packages as cards (client revisions, November 2026),
       straight under the raw material, where clients look first (revision 6 #7). */}
   {offerSet && !types && (
@@ -150,15 +171,35 @@ const unsureHref = `/contact?about=${encodeURIComponent(offerSet?.topic ?? '')}`
         <div class="prose col-text">
           {offerSet.intro.paragraphs.map((line: string) => <p>{q(line)}</p>)}
         </div>
-        <dl class="pairs col-wide space-7">
-          {offerSet.intro.services.map((sv: { label: string; body: string }) => <div class="reveal"><dt>{sv.label}</dt><dd>{q(sv.body)}</dd></div>)}
-        </dl>
+        {flowServices.map((sv: Record<string, any>) => (
+          <div class="flow col-wide space-7 reveal">
+            <h3 class="flow__title">{sv.label}</h3>
+            <div class="flow__card">
+              <div class="flow__list">
+                <p class="label">{sv.flow.fromLabel}</p>
+                <ul role="list">{sv.flow.from.map((item: string) => <li>{q(item)}</li>)}</ul>
+              </div>
+              <p class="flow__joiner" aria-hidden="true"><span class="label">{sv.flow.joiner}</span><span class="flow__arrow">→</span></p>
+              <div class="flow__list">
+                <p class="label">{sv.flow.intoLabel}</p>
+                <ul role="list">{sv.flow.into.map((item: string) => <li>{q(item)}</li>)}</ul>
+              </div>
+            </div>
+            {sv.flow.note && <p class="flow__note">{q(sv.flow.note)}</p>}
+          </div>
+        ))}
+        {pairServices.length > 0 && (
+          <dl class="pairs col-wide space-7">
+            {pairServices.map((sv: { label: string; body: string }) => <div class="reveal"><dt>{sv.label}</dt><dd>{q(sv.body)}</dd></div>)}
+          </dl>
+        )}
         <p class="col-text space-7">{q(offerSet.intro.close)}</p>
         <div class="offers-wrap space-8"><OfferCards service={service.offers} route={service.route} /></div>
         <div class="prose col-text offers__after">
           {offerSet.custom && <p class="small">{q(offerSet.custom)}</p>}
           <p class="small">{offerSet.unsure.before} <a class="textlink" href={unsureHref}>{offerSet.unsure.link}</a> {offerSet.unsure.after}</p>
         </div>
+        {service.ctaRepeat && <p class="col-text cta-again"><a class="btn btn--lg" {...discoveryAttrs}>{discovery.label}{discovery.external && <span class="visually-hidden">{global.newTab}</span>}</a></p>}
       </div>
     </section>
   )}
@@ -210,7 +251,8 @@ const unsureHref = `/contact?about=${encodeURIComponent(offerSet?.topic ?? '')}`
       </ol>
       <div class="prose col-text space-7">
         {service.footnote && <p class="small muted">{q(service.footnote)}</p>}
-        {!service.quote && <a class="textlink" href={service.cta.href}>{service.cta.label} <span class="arrow" aria-hidden="true">→</span></a>}
+        {!service.quote && !service.ctaRepeat && <a class="textlink" href={service.cta.href}>{service.cta.label} <span class="arrow" aria-hidden="true">→</span></a>}
+        {service.ctaRepeat && <p class="cta-again"><a class="btn btn--lg" {...discoveryAttrs}>{discovery.label}{discovery.external && <span class="visually-hidden">{global.newTab}</span>}</a></p>}
       </div>
     </div>
   </section>

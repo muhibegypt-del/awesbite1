@@ -265,3 +265,7 @@ Not done: the enquiry box (#1) waits for the owner's choice of form service.
 ## 20. No em dashes anywhere (November 2026)
 
 Owner's instruction. The inventory, with every place and what replaced it, is [`audit/emdash-inventory-2026-11.md`](audit/emdash-inventory-2026-11.md). 47 places on 14 built pages (mostly the page title separator, now ` · `) and 48 in the source, all rephrased with a comma, colon or semicolon; her copy included. CLAUDE.md carries the rule and a check command.
+
+## 21. Muhib 7 (December 2026)
+
+Her spreadsheet, Word notes and new About and Content copy; the record, with each point's status and what is DRAFT, is [`audit/client-feedback-2026-12/feedback-7.md`](audit/client-feedback-2026-12/feedback-7.md). Repurpose: her new top line and subheading, "Why repurposing" above the packages (her notes, tightened), her send/into lists as a card, GEO, LinkedIn and A/B subject lines in "What I take on", the booking button repeated through the page, "A focused working relationship" removed. Packages: her lists in full, no word count, "Minimum 3 month commitment" on the Retainer card, her Retainer headline and "How to get started" steps (the form link waits on her). About and Content: her new copy in short paragraphs, with her three service lines and pull lines. Voice: her portrait.

@@ -588,6 +588,47 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 .swap > div { display: grid; gap: var(--s-2); align-content: start; padding-top: var(--s-4); border-top: 1px solid var(--rule); }
 @media (min-width: 768px) { .swap { grid-template-columns: 1fr 1fr; gap: var(--s-7); } }
 
+/* What you can send, and what it becomes (Muhib 7 #11): her two lists as a
+   picture, on a cream card, joined by "into". Stacked on a phone. */
+.flow__title { margin-block-end: var(--s-4); font-family: var(--serif); font-size: var(--t-h3); font-weight: 400; line-height: var(--lh-tight); }
+.flow__card { display: grid; gap: var(--s-5); padding: var(--s-6); background: var(--lift); border: 1px solid var(--rule); border-radius: var(--radius); }
+.flow__list { display: grid; gap: var(--s-3); align-content: start; }
+.flow__list ul { display: grid; }
+.flow__list li { padding-block: var(--s-3); border-top: 1px solid var(--rule); }
+.flow__joiner { display: flex; align-items: center; gap: var(--s-3); color: var(--clay-ink); }
+.flow__joiner .label { color: var(--clay-ink); }
+.flow__arrow { font-size: var(--t-h3); line-height: 1; color: var(--clay); transform: rotate(90deg); }
+.flow__note { margin-block-start: var(--s-5); max-width: var(--measure); color: var(--ink-soft); }
+@media (min-width: 768px) {
+  .flow__card { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: var(--s-6); padding: var(--s-7); }
+  .flow__joiner { flex-direction: column; justify-content: center; }
+  .flow__arrow { transform: none; }
+}
+
+/* About: her three 'I teach / repurpose / perform words' lines above the
+   story, each verb a link to its service (Muhib 7 #3). */
+.trio { display: grid; gap: var(--s-4); padding-block-end: var(--s-6); border-bottom: 1px solid var(--rule); }
+.trio a { color: var(--clay-ink); text-decoration: underline; text-decoration-color: var(--clay); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+.trio a:hover { text-decoration-thickness: 2px; }
+
+/* A pull line: one of her own one-line paragraphs, set apart in Literata
+   italic with a clay rule (Muhib 7 #3). */
+.prose .pull {
+  margin-block: var(--s-6);
+  padding-inline-start: var(--s-5);
+  border-inline-start: 2px solid var(--clay);
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 300;
+  font-size: var(--t-lead);
+  line-height: var(--lh-snug);
+  color: var(--dark);
+}
+.prose .pull--close { margin-block-end: 0; }
+
+/* The booking button again, further down a long page (Muhib 7). */
+.cta-again { margin-block-start: var(--s-7); }
+
 /* A running line of italic tags instead of a row of chips. */
 .voice { margin-block-start: var(--s-8); }
 .tagline { font-family: var(--serif); font-style: italic; font-weight: 300; font-size: var(--t-lead); color: var(--ink-soft); }
@@ -710,6 +751,10 @@ main:focus { outline: none; } /* skip-link target; a ring round the page helps n
 .pkg__types .type__tagline { display: block; font-size: var(--t-body); }
 .pkg__notes { display: grid; gap: var(--s-2); }
 .pkg__notes li { max-width: var(--measure); }
+.pkg__about { margin-block-start: var(--s-4); max-width: var(--measure); }
+.pkg__start { display: grid; gap: var(--s-3); counter-reset: start; }
+.pkg__start li { counter-increment: start; display: grid; grid-template-columns: var(--s-6) minmax(0, 1fr); max-width: var(--measure); }
+.pkg__start li::before { content: counter(start); font-family: var(--serif); font-size: var(--t-lead); line-height: var(--lh-snug); color: var(--clay-ink); }
 
 .pkg__card { display: flex; flex-direction: column; align-self: start; padding: var(--s-6); background: var(--lift); border: 1px solid var(--rule); border-radius: var(--radius); }
 .pkg__price { font-family: var(--sans); font-size: var(--t-h2); font-weight: 500; line-height: 1; font-variant-numeric: lining-nums; color: var(--dark); }

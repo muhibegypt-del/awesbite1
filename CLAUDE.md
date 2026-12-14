@@ -88,6 +88,7 @@ The `.txt` files are extracts made because this cloud container cannot render PD
 - TEACH: primary school content was deleted at her request (November 2026).
 - November 2026 round, still open: the "texture" remark (unchanged), wording for a teaching item in the collaborations list, (About's credentials now match Home's: revision 6 #12.) (The IELTS full name was dropped in feedback 5 #8; the Teach packages were settled in #19.)
 - Revision 6 (November 2026): record and status in `audit/client-feedback-2026-11/feedback-6.md`. DRAFT for her approval: the About phrase 'teaching them how to connect with their examiner', the video titles. Open: the enquiry box (form service not chosen).
+- Muhib 7 (December 2026): record and status in `audit/client-feedback-2026-12/feedback-7.md`. DRAFT for her approval: the Repurpose 'Why repurposing' text, the send/into card's labels and note, the added lines in 'What I take on'. Waiting on her: the short application form's link (`applyHref` on the Retainer in `offerings.json`) and the YouTube link. The revision 6 About DRAFT phrase is gone: her new About copy replaced it.
 - Feedback 5 points 18 to 25 were actioned on the owner's instruction with decisions recorded in `audit/client-feedback-2026-11/ssot-general.md`; the new package wording is DRAFT for her approval.
 
 ## Design rules: do not violate these

@@ -19,9 +19,11 @@ import { discovery } from '../lib/discovery.js';
 
 const { about } = site;
 const labels = pages.about;
-/* Her intro opens the passage rather than standing above it as a larger
-   serif paragraph: one passage, one style. */
-const passage = [about.intro, ...about.paragraphs];
+/* Her copy in her own short paragraphs (Muhib 7 #3), after her three
+   'I teach / repurpose / perform words' lines, each verb linking to its
+   service. Her emphasis is *asterisked* in the JSON and set in italic. */
+const passage = about.paragraphs;
+const emph = (line: string) => q(line).split(/\*(.+?)\*/);
 /* One paragraph names the Television Workshop: it keeps its link. */
 const linked = (line: string) => {
   const { text, href } = about.workshopLink;
@@ -40,18 +42,23 @@ const linked = (line: string) => {
 
   <section class="sec sec--cream" aria-label={about.heading}>
     <div class="bleed about">
-      {/* The anthology portrait, cropped close and upright: Narration shows
-          the same frame whole and wide, so the two read as different. */}
+      {/* The anthology portrait, cropped close and upright. */}
       <div class="about__photo reveal">
         <Photo src={about.portrait} alt={about.portraitAlt} sizes="(min-width: 1024px) 40vw, 100vw" eager />
       </div>
       <div class="about__text prose reveal">
+        <ul class="trio" role="list">
+          {about.trio.map((item: { text: string; href: string }) => (
+            <li>{emph(item.text).map((part, i) => i === 1 ? <a href={item.href}><em>{part}</em></a> : i % 2 ? <em>{part}</em> : part)}</li>
+          ))}
+        </ul>
         {passage.map((line) => {
           const link = linked(line);
           return link
             ? <p>{q(link.before)}<a href={link.href} target="_blank" rel="noopener noreferrer">{link.text}<span class="visually-hidden">{global.newTab}</span></a>{q(link.after)}</p>
             : <p>{q(line)}</p>;
         })}
+        <p class="pull pull--close">{q(about.closing)}</p>
       </div>
     </div>
   </section>

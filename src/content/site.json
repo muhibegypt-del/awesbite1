@@ -13,7 +13,7 @@
       "story": [
         "I built a brand around something I have always cherished: words. It began when I returned home after teaching abroad for almost a decade, and realised I had spent most of my life either teaching, writing, or performing words for others.",
         "I decided I wanted to design a one-stop shop; where students, creators, and authors alike could find me in my own literary haven.",
-        "So, I got to work - and have since curated this space for us; a space where connection is made possible through the taught, written, and spoken word."
+        "So, I got to work, and have since curated this space for us; a space where connection is made possible through the taught, written, and spoken word."
       ],
       "audience": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author looking to voice life into the written word, you’re in the right place.",
       "audienceRetired": "Whether you’re an English student finding your way through a text, a creator wanting your best ideas shaped into writing that reaches further, or an author or business looking to give new life and voice to the written word, you’re in the right place.",
@@ -287,9 +287,11 @@
       "audience": "For authors, publishers and producers",
       "oneLiner": "I take the time to understand the text and its intention, then deliver a thoughtful performance that holds the listener's attention.",
       "cta": { "label": "Request a custom audition", "href": "/contact?about=Voice+work" },
-      "image": "/images/aneesa-with-poetry-anthology.webp",
-      "imageAlt": "Aneesa resting her chin on her hands beside an anthology of poetry",
-      "imagePosition": "65% center",
+      "_comment_image": "Muhib 7 #16: her portrait (the Home photograph) in place of the anthology photograph, which stays on About.",
+      "image": "/images/aneesa-portrait.webp",
+      "imageAlt": "Aneesa smiling in a softly lit black-and-white portrait",
+      "imagePosition": "72% center",
+      "imageRetired": "/images/aneesa-with-poetry-anthology.webp",
       "problemLabel": "The performance",
 
       "reelsHeading": "Listen",
@@ -411,7 +413,9 @@
       "pillar": "The Written Word",
       "plain": "Content repurposing",
       "audience": "For coaches, creators and podcasters",
-      "oneLiner": "I turn voice notes, recordings and existing content into clear long-form and short-form writing that still sounds like you.",
+      "oneLiner": "I repurpose long-form content into clear writing that still sounds like you; helping you get off the never-ending conveyor belt that is content creation; providing a longer shelf life for your best ideas.",
+      "oneLinerRetired": "I turn voice notes, recordings and existing content into clear long-form and short-form writing that still sounds like you.",
+      "_comment_oneLiner": "Muhib 7 #8: her line, verbatim.",
       "cta": { "label": "Discuss a repurposing project", "href": "/contact?about=Content+repurposing" },
       "image": "/images/aneesa-reviewing-a-manuscript.webp",
       "imageAlt": "Aneesa reviewing and annotating a manuscript",
@@ -430,7 +434,7 @@
       "swapHeading": "What you send, and what comes back",
       "swap": {
         "fromLabel": "You send",
-        "from": "A voice note, podcast episode, video or any other recording in which your thinking already exists.", "fromRetired": "A voice note, podcast episode, old newsletter or any other material in which your thinking already exists.",
+        "from": "A long-form piece of video or audio content that contains your best ideas; the ones that lead naturally to your offers.", "fromRetired": "A voice note, podcast episode, video or any other recording in which your thinking already exists.", "fromRetiredEarlier": "A voice note, podcast episode, old newsletter or any other material in which your thinking already exists.",
         "toLabel": "You get back",
         "to": "Long-form and short-form content adapted for more than one platform and written in a voice that remains recognisably yours."
       },
@@ -479,7 +483,16 @@
       "offers": "repurposing",
       "tracksHeading": "What I take on",
       "_comment_tracks": "Feedback 5 #21: her five repurposing products from her client welcome pack, in its order (the SEO blog post first: it is the first thing she makes from a video). Each line is the first sentence of her own description there, as the one-sentence 'why' she asked for. 'Repurposing systems' is not one of her products; the earlier list is kept as tracksRetired.",
+      "_comment_tracksMuhib7": "Muhib 7 #15: LinkedIn added with its benefits, GEO and 'cited by AI' on blog posts, two subject lines for A/B testing on emails, her socials list. The added sentences and the LinkedIn line are DRAFT for her approval. The feedback 5 list is kept as tracksFeedback5.",
       "tracks": [
+        { "label": "SEO & GEO blog posts", "body": "Turn your existing ideas and conversations into searchable, evergreen content that helps potential customers discover your business through Google. Each post is also optimised for AI search (GEO), so it has a better chance of being cited by AI tools." },
+        { "label": "Email newsletters", "body": "Stay connected with your audience through thoughtful, value-driven emails that keep your brand front of mind. Each one comes with two optimised subject lines for A/B testing." },
+        { "label": "Social media posts", "body": "Carousels, captions or short video scripts. Extend the reach of your existing content with engaging posts that communicate your expertise and reinforce your brand identity." },
+        { "label": "LinkedIn posts", "body": "Stay visible to the people who hire you, with posts drawn from your own ideas that build your authority and start conversations in your industry." },
+        { "label": "Pinterest pins", "body": "Give your content a longer shelf life by transforming it into searchable Pinterest pins that lead audiences back to your website and other platforms." },
+        { "label": "Micro video clips", "body": "Repurpose longer videos, podcasts and conversations into short, engaging clips designed to capture attention across social platforms." }
+      ],
+      "tracksFeedback5": [
         { "label": "SEO blog posts", "body": "Turn your existing ideas and conversations into searchable, evergreen content that helps potential customers discover your business through Google." },
         { "label": "Email newsletters", "body": "Stay connected with your audience through thoughtful, value-driven emails that keep your brand front of mind." },
         { "label": "Social media posts", "body": "Extend the reach of your existing content with engaging posts that communicate your expertise and reinforce your brand identity." },
@@ -497,9 +510,22 @@
       "examples": null,
       "examplesPlaceholder": "[ BEFORE AND AFTER EXAMPLES WILL GO HERE: one source (voice note or podcast) shown beside what it became. Two or three, with client permission. ]",
 
-      "background": {
+      "backgroundRetired": {
         "heading": "A focused working relationship",
         "body": "I work with a small number of writing clients at a time, allowing for close attention and a genuinely collaborative process. Each project is quoted according to its scope."
+      },
+      "_comment_why": "Muhib 7 #17 and the owner's reply to her: her 'additional notes' tightened to about 180 words from her own sentences, phrasing polished, placed above the packages; 'A focused working relationship' deleted at her request. DRAFT for her approval; her full text is kept in audit/client-feedback-2026-12/ for a blog post. *Asterisks* mark emphasis, set in italic.",
+      "_comment_ctaRepeat": "Owner (December 2026): the booking button repeated through the page, after Why repurposing, after the packages and at the end, a screen or more apart so one filled button shows at a time.",
+      "ctaRepeat": true,
+      "why": {
+        "label": "Why repurposing",
+        "paragraphs": [
+          "Imagine a never-ending content to-do list, with no system or structure behind it. Or a loosely based content ‘strategy’ that runs out of steam as soon as you hit ‘send’, on a post that may or may not reach the right people, depending on the algorithm’s mood that day.",
+          "Most content systems *aren’t built to last*. A content ecosystem is different: everything works together to nurture, sell and scale your message sustainably, so you’re not starting from scratch each week.",
+          "Long-form pieces, such as blog articles and email newsletters, create more places for your business to be found, and keep attracting people to your offers years later. You reinforce your message again and again; repetitive for you perhaps, but not for a receptive audience.",
+          "Meanwhile, you can step away from churning out content for its own sake and focus on the next steps for your business, knowing your best ideas are being carefully preserved and repurposed for different platforms.",
+          "You want content that is rich, enduring and considered; content that captures your best insights and pays dividends further down the line."
+        ]
       },
       "proofHeading": "Testimonials",
       "proof": null,
@@ -512,18 +538,41 @@
     "revision6Retired": ["Words have elevated people by allowing them to understand not only themselves, but the world around them, and have granted them real opportunities in their own lives.", "I can help students and small business owners by either teaching them the grade to connect with their examiner, repurposing their voice to connect with their readers, or performing their words to connect with their listeners.", "my extensive travels have only ever deep-rooted love for words, culture, and connection."],
     "_comment": "About copy verbatim from the client's notes (approval PDF section 03), broken into paragraphs at sentence ends. The earlier About copy is kept under `retired` as content and is not shown.",
     "heading": "Aneesa",
-    "intro": "I am an English teacher, writer, and voice artist with 12 years of classroom experience across four countries. My work is grounded in listening closely, identifying what is needed and responding with care.",
+    "_comment_muhib7": "Muhib 7 #3 (December 2026): her new About copy from her Google Doc, verbatim, in her short paragraphs (2 to 3 sentences each). Her bold is set in italic (*asterisks*); each trio verb links to its service. Typeset only: the spaced hyphens became commas; 'Television Workshop' restored where her draft read 'the renowned.' (the owner confirmed). The earlier copy is kept under muhib7Retired.",
+    "trio": [
+      {"text": "I *teach* words to help older and younger students *understand* how they work so that they’re not stuck in their next English exam.", "href": "/teaching"},
+      {"text": "I *repurpose* words to help creators and founders *preserve and extend* their best ideas so that their content doesn't feel like an endless hamster wheel.", "href": "/repurposing"},
+      {"text": "I *perform* words to help authors and companies bring their words to *life* so that listeners are engaged and receptive to core messages.", "href": "/narration"}
+    ],
+    "closing": "It is lovely to have you here.",
     "workshopLink": {
       "text": "Television Workshop",
       "href": "https://www.thetelevisionworkshop.co.uk/"
     },
     "paragraphs": [
-      "Discovering that I had a natural knack with the English language from a young age, I then knew that I wanted to use these same words to help others; whether teaching, writing, or performing them. I can help students and small business owners by either teaching them how to connect with their examiner, repurposing their voice to connect with their readers, or performing their words to connect with their listeners.",
-      "My teenage years and early twenties were spent at various acting schools across the Midlands, culminating in my training at the renowned Television Workshop, where I became familiar with auditioning for both plays and casting directors. This fed into my already existent love for theatre and film. During this time, I also performed as a spoken word poet and volunteered my time reading stories in care homes, where I further indulged in my love for performing words and bringing them to life.",
-      "From a young age I also knew I wanted to teach abroad and see the world. So upon graduating with a 1st class in English, I initially taught as an English teaching assistant across primary and secondary schools, before teaching English as a second language with the British Council in Egypt, before then moving to Saudi Arabia. I returned to the UK to gain my PGCE before receiving my QTS in Qatar. It was here that I then taught English Language and Literature to 11-18 year olds for 5 years at a private British international school.",
-      "From America to Australia; Canada to Croatia; or Morocco to Malaysia - my extensive travels have only ever deepened love for words, culture, and connection.",
-      "After years of travel, a textured word is a place where my love for words, literature, analysis and performance can finally come and take root; where I can encapsulate my years wrapped up in all things - and use these skills to help others achieve their own goals; whether for an exam, content, or an audiobook. It is a place that enables me to work with an array of people, all with different goals in mind, but a shared interest in utilising words to get there."
+      "I am an English teacher, writer, and voice actor with 12 years of classroom experience across four countries.",
+      "My work is grounded in listening closely, identifying what is needed, and responding with care.",
+      "Discovering that I had a natural knack with the English language from a young age, I knew I wanted to use words to help others; whether teaching, writing, or performing them.",
+      "My teenage years and early twenties were spent at various acting schools across the Midlands, culminating in my training at the renowned Television Workshop.",
+      "Here, I became familiar with auditioning for plays and auditioning for casting directors. This fed into my forever persistent love for theatre and film.",
+      "During this time, I performed as a spoken word poet and volunteered my time reading stories in care homes, where I got to witness the joy people derive from storytelling.",
+      "I also knew I wanted to teach abroad and see the world from a young age. Upon graduating with a 1st class degree in English, I initially taught as an English teaching assistant across primary and secondary schools, before being trained by the British Council as an ESL teacher for adults.",
+      "This venture took me to both Egypt and Saudi Arabia, the latter being an all-female college where I worked with women who wished to enter the work force.",
+      "I then returned to the UK to gain my PGCE before travelling out to the Middle East, where I spent the next 5 years in Qatar. It was here that I taught the British Curriculum in English Language and Literature; from KS3 through to A-Level at a British international school.",
+      "From America to Australia; Canada to Croatia; or Morocco to Malaysia, my extensive travels have only ever deepened my love for words, culture, and connection.",
+      "After years of travel, a textured word is a place where my love for words, literature, and performance finally takes root; where I can use all of the skills gained over the years to help others achieve their own goals; whether for an exam, content, or an audiobook.",
+      "This space, a textured word, is a place that enables me to work with an array of people, all with different goals in mind, but a shared desire to utilise words to get there."
     ],
+    "muhib7Retired": {
+      "intro": "I am an English teacher, writer, and voice artist with 12 years of classroom experience across four countries. My work is grounded in listening closely, identifying what is needed and responding with care.",
+      "paragraphs": [
+        "Discovering that I had a natural knack with the English language from a young age, I then knew that I wanted to use these same words to help others; whether teaching, writing, or performing them. I can help students and small business owners by either teaching them how to connect with their examiner, repurposing their voice to connect with their readers, or performing their words to connect with their listeners.",
+        "My teenage years and early twenties were spent at various acting schools across the Midlands, culminating in my training at the renowned Television Workshop, where I became familiar with auditioning for both plays and casting directors. This fed into my already existent love for theatre and film. During this time, I also performed as a spoken word poet and volunteered my time reading stories in care homes, where I further indulged in my love for performing words and bringing them to life.",
+        "From a young age I also knew I wanted to teach abroad and see the world. So upon graduating with a 1st class in English, I initially taught as an English teaching assistant across primary and secondary schools, before teaching English as a second language with the British Council in Egypt, before then moving to Saudi Arabia. I returned to the UK to gain my PGCE before receiving my QTS in Qatar. It was here that I then taught English Language and Literature to 11-18 year olds for 5 years at a private British international school.",
+        "From America to Australia; Canada to Croatia; or Morocco to Malaysia - my extensive travels have only ever deepened love for words, culture, and connection.",
+        "After years of travel, a textured word is a place where my love for words, literature, analysis and performance can finally come and take root; where I can encapsulate my years wrapped up in all things - and use these skills to help others achieve their own goals; whether for an exam, content, or an audiobook. It is a place that enables me to work with an array of people, all with different goals in mind, but a shared interest in utilising words to get there."
+      ]
+    },
     "portrait": "/images/aneesa-with-poetry-anthology.webp",
     "portraitAlt": "Aneesa resting her chin on her hands beside an anthology of poetry",
     "reflectionFlag": null,

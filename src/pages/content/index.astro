@@ -38,7 +38,8 @@ const collab = pages.collaborations;
       {/* Her introduction as one passage in the home page's body face (client revisions, November 2026). */}
       <article class="prose col-text">
         <p>{q(intro.lede)}</p>
-        {intro.paragraphs.map((line) => <p>{q(line)}</p>)}
+        {/* Two of her one-line paragraphs stand out as pull lines (Muhib 7 #3). */}
+        {intro.paragraphs.map((line: string | { pull: string }) => typeof line === 'string' ? <p>{q(line)}</p> : <p class="pull">{q(line.pull)}</p>)}
       </article>
     </div>
   </section>
