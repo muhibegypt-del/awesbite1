@@ -66,5 +66,52 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/tuition{/}?",
+      "destination": "/teaching/",
+      "permanent": true
+    },
+    {
+      "source": "/writing{/}?",
+      "destination": "/repurposing/",
+      "permanent": true
+    },
+    {
+      "source": "/teaching/premium-retainer{/}?",
+      "destination": "/teaching/core-retainer/",
+      "permanent": true
+    },
+    {
+      "source": "/repurposing/content-multiplier{/}?",
+      "destination": "/repurposing/thought-leadership-retainer/",
+      "permanent": true
+    },
+    {
+      "source": "/content/introduction{/}?",
+      "destination": "/content/#introduction",
+      "permanent": true
+    },
+    {
+      "source": "/content/collaborations{/}?",
+      "destination": "/content/#collaborations",
+      "permanent": true
+    },
+    {
+      "source": "/content/socials{/}?",
+      "destination": "/content/",
+      "permanent": true
+    },
+    {
+      "source": "/content/youtube{/}?",
+      "destination": "/content/",
+      "permanent": true
+    },
+    {
+      "source": "/content/substack{/}?",
+      "destination": "/content/",
+      "permanent": true
+    }
   ]
 }
