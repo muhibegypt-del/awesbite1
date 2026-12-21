@@ -19,8 +19,9 @@ src/
   layouts/Service.astro    the three service pages, driven by site.json (no id branches)
   pages/                   index (hub), teaching, repurposing, narration (labelled Voice),
                            about, contact, content (one page), thank-you, 404
-                           redirects: tuition, writing; content/introduction, substack,
-                           youtube, socials, collaborations (to /content or its sections)
+                           (retired addresses are permanent redirects in vercel.json,
+                           not pages: tuition, writing, premium-retainer,
+                           content-multiplier, the old content sub-pages)
   components/              Header, Footer, Wordmark, PencilMark, Photo, HubHero, Masthead,
                            SectionHead, ServiceList, Honours, EssayBand, Note, PriceList,
                            TrackList, VideoList, SocialLinks, OfferCards
@@ -44,7 +45,7 @@ public/audio/              voice samples: neutral filenames, ID3 tags stripped
 public/video/              her samples on screen: 720p H.264, metadata stripped, a JPEG poster each
 src/pages/sitemap.xml.js   the sitemap, from the page list and offerings.json; robots.txt.js points to it
 src/lib/discovery.js       where every Book a free discovery call button goes (Calendly once set, else /contact)
-vercel.json                security headers on every page; cache headers: fonts, audio and video are
+vercel.json                permanent redirects for retired addresses; security headers on every page; cache headers: fonts, audio and video are
                            cached for a year, so a changed file must get a new filename
 ```
 
